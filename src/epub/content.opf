@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/j-storer-clouston/the-spy-in-black</dc:identifier>
 		<dc:date>2025-07-29T16:54:28Z</dc:date>
@@ -40,12 +40,12 @@
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:description id="description">A German submarine officer risks his life liaising with British informers during the First World War.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>A German submarine officer risks his life liaising with British informers during the First World War.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;During the Great War, German U-boat officer Conrad von Belke possesses the bravery, intellect, and facility in English for him to undertake intelligence work in the far north of Scotland. His mission is to provide information on movements of the British fleet in support of an audacious German submarine attack on their enemy. He’s not acting alone, however; his actions are guided locally by the experienced professional spy Adolph Tiel, who is in turn abetted by a most alluring and winsome “sister.”&lt;/p&gt;
 			&lt;p&gt;German strategy made substantial use of U-boats in attacking merchant shipping, believing this would rapidly and decisively weaken the Allied forces. Publication of &lt;a href="https://standardebooks.org/ebooks/j-storer-clouston"&gt;Clouston’s&lt;/a&gt; novel in 1917 coincided with Germany’s policy of extending unrestricted U-boat warfare.&lt;/p&gt;
 			&lt;p&gt;J. Storer Clouston was a native of Orkney, the real-life setting for this spy thriller. While not as famous as &lt;a href="https://standardebooks.org/ebooks/john-buchan"&gt;John Buchan&lt;/a&gt;, Clouston’s work shares with that of his contemporary Scot a flair for dashing action and evocative locations. Such was the continuing appeal of &lt;i&gt;The Spy in Black&lt;/i&gt; that in 1939 it became the basis of a critically acclaimed film of the same name.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/33996</dc:source>
 		<dc:source>https://archive.org/details/spyinblack00clou</dc:source>
