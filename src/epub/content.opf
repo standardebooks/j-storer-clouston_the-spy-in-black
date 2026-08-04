@@ -40,7 +40,7 @@
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:abstract>A German submarine officer risks his life liaising with British informers during the First World War.</dc:abstract>
+		<meta property="schema:abstract">A German submarine officer risks his life liaising with British informers during the First World War.</meta>
 		<dc:description>
 			&lt;p&gt;During the Great War, German U-boat officer Conrad von Belke possesses the bravery, intellect, and facility in English for him to undertake intelligence work in the far north of Scotland. His mission is to provide information on movements of the British fleet in support of an audacious German submarine attack on their enemy. He’s not acting alone, however; his actions are guided locally by the experienced professional spy Adolph Tiel, who is in turn abetted by a most alluring and winsome “sister.”&lt;/p&gt;
 			&lt;p&gt;German strategy made substantial use of U-boats in attacking merchant shipping, believing this would rapidly and decisively weaken the Allied forces. Publication of &lt;a href="https://standardebooks.org/ebooks/j-storer-clouston"&gt;Clouston’s&lt;/a&gt; novel in 1917 coincided with Germany’s policy of extending unrestricted U-boat warfare.&lt;/p&gt;
