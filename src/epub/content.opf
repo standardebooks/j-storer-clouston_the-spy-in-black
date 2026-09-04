@@ -31,8 +31,8 @@
 		<dc:title id="title">The Spy in Black</dc:title>
 		<meta property="file-as" refines="#title">Spy in Black, The</meta>
 		<dc:subject id="subject-1">Spy stories</dc:subject>
-		<dc:subject id="subject-2">Germans -- England -- Fiction</dc:subject>
-		<dc:subject id="subject-3">Germany. Kriegsmarine -- Officers -- Fiction</dc:subject>
+		<dc:subject id="subject-2">Germans--England--Fiction</dc:subject>
+		<dc:subject id="subject-3">Germany. Kriegsmarine--Officers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85127066</meta>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
